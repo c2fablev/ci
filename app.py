@@ -3,7 +3,7 @@ import unittest
 
 def armstrong_szam(n: int):
     n = str(n)
-    m = 0
+    m = 3 # 0
     jegyek = []
     for i in range(0, len(n)):
         jegyek.append(int(n[i]))
